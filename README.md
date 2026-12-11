@@ -402,6 +402,7 @@ logistics-analytics-olist/
 │   ├── 01_vw_resumo_entrega_estado.sql
 │   ├── 02_vw_resumo_categoria_frete.sql
 │   └── 03_vw_satisfacao_por_prazo.sql
+├── .gitattributes
 ├── .gitignore
 └── README.md
 ```
